@@ -1,0 +1,40 @@
+{
+  "app_name": "QuickSub Studio",
+  "app_id": "com.quicksub.studio",
+  "version": "1.0.0",
+  "build_number": 100,
+  "release_date": "2026-12-26",
+  "mandatory": false,
+  "min_supported_version": "1.0.0",
+  "platform": "win32",
+  "arch": "x64",
+  "installer_filename": "QuickSub Studio-Setup-1.0.0.exe",
+  "download_url": "https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME/releases/download/v1.0.0/QuickSub.Studio-Setup-1.0.0.exe",
+  "release_page_url": "https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME/releases/tag/v1.0.0",
+  "file_size_bytes": 661947663,
+  "file_size_mb": 631.3,
+  "sha256": "8932900F1D80632E1083D35A920801BE65CCD751C47939526FD928C89FDF24C1",
+  "release_notes_km": [
+    "បញ្ចូល Python Dependencies & FFmpeg ពេញលេញក្នុងឯកសារ .exe (Install ហើយប្រើបានភ្លាមៗ)",
+    "អក្សរ Subtitle លោតតាមពាក្យនិយាយ ១ ជួរស្អាត + ផ្ទៃខ្មៅស្រាលខាងក្រោយអក្សរ និងដាក់ចូលវីដេអូពេល Export (គាំទ្រ Font ខ្មែរគ្រប់ប្រភេទ)",
+    "លេង Style អក្សរ ៧ ប្រភេទ (Gold Glow, Neon Cyan, Cinema 3D, Clean Pill, Rainbow, Fire Glow, Box Pill), Outline, BG, ពណ៌ និងទំហំលើអេក្រង់ផ្ទាល់",
+    "លុបសំឡេងដើមទុកតែភ្លេងកម្រិត Studio STFT, Crop Video ភ្លាមៗ និងប៊ូតុង Flip ឆ្វេង/ស្តាំ",
+    "ប្រព័ន្ធ Save As ជ្រើសរើស MP4 / MP3 / SRT និង License Key តាមចំនួនថ្ងៃ (គាំទ្រ Cloud 1-Device Lock)"
+  ],
+  "release_notes_en": [
+    "Fully standalone Windows installer bundling embedded Python runtime, all dependencies, and FFmpeg",
+    "Single-line rolling Word-by-Word Pop subtitles with translucent backdrop & native Khmer font burn-in on export",
+    "7 live subtitle style presets, custom colors, fonts, outline, background pill, and position controls",
+    "Studio STFT vocal removal (keep BGM), instant non-blocking Crop Video preview, and Mirror Flip",
+    "Multi-format Save As (MP4, MP3, SRT) and day-based License Activation with Cloud 1-Device Lock support"
+  ],
+  "changelog": [
+    {
+      "version": "1.0.0",
+      "release_date": "2026-12-26",
+      "download_url": "https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME/releases/download/v1.0.0/QuickSub.Studio-Setup-1.0.0.exe",
+      "sha256": "8932900F1D80632E1083D35A920801BE65CCD751C47939526FD928C89FDF24C1",
+      "notes": "Initial standalone release of QuickSub Studio v1.0.0"
+    }
+  ]
+}
